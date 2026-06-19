@@ -1,0 +1,36 @@
+Herramienta utilizada: GitHub Copilot
+
+Prompt: Mejora visualmente este formulario HTML utilizando CSS moderno y diseño
+responsivo. te doy un ejemplo sin tocar el index ni los scripts.
+Resultado:Ahora la página se ve moderna y profesional. Recuerda que para los badges de colores en la tabla, necesitarás agregar clases como badge badge-software a los <td> correspondientes en el HTML cuando generates dinámicamente.
+
+Prompt:las palabras no tienen sentido
+Resultado:El CSS ahora es limpio, profesional y funcional sin palabras o símbolos confusos. El diseño sigue siendo moderno y responsivo, pero enfocado solo en lo visual importante: colores, tipografía, espaciado y efectos hover.
+
+Prompt:las palabras de la tabla solicitudes registradas no se ven
+Resultado:Ahora los títulos "Nueva solicitud de soporte" y "Solicitudes registradas" deberían verse perfectamente en color azul oscuro sobre fondo blanco.
+
+promt:ahora necesito que las solicitudes registradas no esten en medio de la pantalla.
+Resultado:He alineado la columna de "Solicitudes registradas" hacia arriba en el CSS.
+
+Promt:no cambio en nada
+Resultado:He aplicado reglas CSS adicionales en styles.css para cubrir navegadores que insertan automáticamente tbody y forzar que la columna derecha quede alineada arriba.
+
+Promt:ahora necesito que los datos de la tabla de solicitudes registradas se vean ordenadas en columna
+Resultado:He corregido el CSS para que la tabla de "Solicitudes registradas" mantenga su comportamiento de tabla normal y los datos se muestren ordenados en columnas.
+
+Promt:estoy usando chrome, todavia se ve desordenado.
+Resultado:He forzado que #tablasolicitudes use el comportamiento nativo de tabla (columnas alineadas) y añadí reglas de respaldo para Chrome.
+
+Promt:ahora los titulos de nueva solicitud de soporte y solicitudes registradas no estan bien colocados, necesito que los pongas segun su tabla
+Resultado:He centrado y alineado los títulos para que queden sobre sus columnas.
+
+Promt:sigue viendose igual que antes necesito que esten alineados arriba de su tabla
+Resultado:He fijado el ancho de la columna izquierda y forzado que cada encabezado quede sobre su propia columna.
+
+Promt:ahora necesito que la pagina se vea bien en distintos dispositivos no solo en Chrome
+Resultado:Progreso: añadí meta viewport y mejoré la respuesta del layout y la tabla para móviles y tablets.
+
+Promt:en una ventana no tan grande se ven las cosas muy compactas, necesito que las palabras se vean correctamente
+Resultado:He aplicado ajustes CSS para que el formulario no ocupe tanto ancho y la tabla tenga espacio mínimo; además la tabla interna ahora puede desplazarse horizontalmente en su contenedor.
+

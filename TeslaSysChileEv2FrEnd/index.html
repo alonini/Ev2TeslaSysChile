@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TeslaSysChile</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1 id="empresa">TeslaSys Chile</h1>
+        <h1 id="titulo">Sistema de registro de solicitudes de soporte</h1>
+    </div>
+    <table>
+        <tr>
+            <th>Nueva solicitud de soporte</th>
+            <th>Solicitudes registradas</th>
+        </tr>
+        <tr>
+            <td>
+                <form id="formulario">
+                    <label for="nombre">Nombre del colaborador</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre">
+                    <br>
+                    <label for="correo">Correo electronico</label>
+                    <input type="email" id="correo" name="correo" placeholder="Ingrese su correo electronico">
+                    <br>
+                    <label for="areatrabajo">Area de trabajo</label>
+                    <input type="text" id="areatrabajo" name="areatrabajo" placeholder="Ingrese el area de trabajo">
+                    <br>
+                    <label for="tiposolicitud">Tipo de solicitud</label>
+                    <select name="tiposolicitud" id="tiposolicitud">
+                        <option value="" disabled selected hidden>Seleccione una opcion</option>
+                        <option value="Hardware">Hardware</option>
+                        <option value="Software">Software</option>
+                        <option value="Redes">Redes</option>
+                        <option value="Seguridad">Seguridad</option>
+                    </select>
+                    <br>
+                    <label for="descripcionproblema">Descripcion del problema</label>
+                    <textarea  rows="4" cols="30" id="descripcionproblema" name="descripcionproblema" placeholder="Describa el problema que presenta..."></textarea>
+                    <button type="submit" id="registrar">Registrar solicitud</button>
+                    <button type="reset" id="limpiar">Limpiar formulario</button>
+
+                </form>
+            </td>
+            <td>
+            <div>
+                <table id="tablasolicitudes">
+                    <tr>
+                        <th>
+                            Nombre
+                        </th>
+                        <th>
+                            Correo
+                        </th>
+                        <th>
+                            Area
+                        </th>
+                        <th>
+                            Tipo de solicitud
+                        </th>
+                        <th>
+                            Descripcion
+                        </th>
+                    </tr>
+                    <tr>
+                        <td>
+                            Ej: Juanito
+                        </td>
+                        <td>
+                            Ej: Juan@gmail.com
+                        </td>
+                        <td>
+                            Ej: Ventas
+                        </td>
+                        <td>
+                            Ej: Software
+                        </td>
+                        <td>
+                            Ej: Exploto el pc
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            </td>
+        </tr>
+    </table> 
+    <footer>TeslaSys Chile - Area de soporte TI</footer>
+    <script src="./script.jss"></script>
+</body>
+</html>
